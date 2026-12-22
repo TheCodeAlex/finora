@@ -1,0 +1,71 @@
+.income {
+  color: var(--green);
+}
+.expense {
+  color: var(--red);
+}
+.seg {
+  display: flex;
+  padding: 4px;
+  background: var(--soft);
+  border-radius: 11px;
+  gap: 4px;
+}
+.seg button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 650;
+}
+.seg button[aria-pressed='true'] {
+  background: color-mix(in srgb, currentColor 12%, transparent);
+}
+.seg button[aria-pressed='false'] {
+  color: var(--muted);
+}
+.entry {
+  display: grid;
+  grid-template-columns: minmax(92px, 15%) 1fr minmax(70px, 24%) 68px;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+}
+.entry + .entry {
+  border-top: 1px solid var(--line);
+}
+.entry strong {
+  text-align: right;
+}
+.entry small {
+  overflow-wrap: anywhere;
+}
+.entry .tile {
+  width: 36px;
+  height: 36px;
+}
+@media (max-width: 670px) {
+  .entry {
+    grid-template-columns: 1fr minmax(75px, 36%);
+    gap: 4px;
+  }
+  .entry > small {
+    grid-area: 2/1;
+  }
+  .entry > .flex {
+    justify-self: end;
+  }
+  .entry .tile {
+    display: none;
+  }
+}
+.filters {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+@media (max-width: 840px) {
+  .filters {
+    grid-template-columns: 1fr 1fr;
+  }
+}

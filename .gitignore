@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.tmp/
+*.tsbuildinfo
+*.log
+
+*.zip
+.env
+.env.*
+*.csv
+finora-*.json
