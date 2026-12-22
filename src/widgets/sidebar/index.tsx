@@ -19,7 +19,7 @@ const icons = [LayoutDashboard, TrendingUp, TrendingDown, CalendarSync, Target, 
 function Logo() {
   return (
     <div className="logo">
-      <img src="/mark.svg" width="36" alt="" />
+      <img src={import.meta.env.BASE_URL + 'mark.svg'} width="36" alt="" />
       Финора
     </div>
   )
